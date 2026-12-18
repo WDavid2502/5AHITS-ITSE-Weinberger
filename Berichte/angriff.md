@@ -15,6 +15,9 @@
 <!-- Aufgabenverteilung: wer von uns 4 hat was gemacht (bitte ausfüllen) -->
 
 ## Idee bzw. Ideenerweiterung
+
+Bei unserem Angriff handelt es sich um einen **Phishing-Angriff**: Über eine gefälschte, dem Microsoft-/Schul-Login nachempfundene Anmeldeseite sollten Zugangsdaten abgegriffen werden. Zielgruppe waren die Schülerinnen, Schüler und Lehrkräfte der HTL Braunau. Solche Angriffe sind auch in der Praxis weit verbreitet – etwa gefälschte Microsoft-365- oder Bank-Anmeldeseiten, die per E-Mail verschickt werden.
+
 Die Anfangsidee war es, dass wir eine Website bauen, welche dann einen Login durch Benutzername und Passwort bietet und man dann durch die Anmeldung an einem Gewinnspiel der HTL Braunau teilnehmen kann, wo man einen 100-Euro-Buffetgutschein gewinnen kann.
  
 Dann haben wir weiterhin überlegt, das noch auszubauen, damit man auch die Klasse angeben muss, da dann der Reiz steigen würde, mehrere Leute aus seiner Klasse für das Gewinnspiel zu motivieren.
