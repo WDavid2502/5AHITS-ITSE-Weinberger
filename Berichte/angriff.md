@@ -10,6 +10,10 @@
  
 ---
  
+## Gruppe und Aufgabenverteilung
+
+<!-- Aufgabenverteilung: wer von uns 4 hat was gemacht (bitte ausfüllen) -->
+
 ## Idee bzw. Ideenerweiterung
 Die Anfangsidee war es, dass wir eine Website bauen, welche dann einen Login durch Benutzername und Passwort bietet und man dann durch die Anmeldung an einem Gewinnspiel der HTL Braunau teilnehmen kann, wo man einen 100-Euro-Buffetgutschein gewinnen kann.
  
@@ -21,6 +25,12 @@ Anschließend haben wir herausgefunden, wie wir die E-Mails verschicken können,
 ### Fertige Idee
 Geeinigt haben wir uns am Ende darauf, von einer externen E-Mail zu schicken und eine Domain zu kaufen und anschließend per Vibe-Coding (Claude) eine Website zu erstellen. Wir haben uns gedacht, da das Buffet sowieso eingemietet ist und eine andere Firma mit einer anderen E-Mail sein könnte, werden wir uns eine realistische E-Mail-Adresse erstellen, welche "Buffet-HtlBraunau" oder so ähnlich heißt. Geeinigt haben wir uns auf "braunau@htl-buffet.at" und "braunauer@htl-buffet.at", damit das Aussenden an viele Ziele funktioniert, haben wir 2 E-Mail-Adressen gebraucht.
  
+## Ethischer Rahmen
+
+Der Angriff wurde ausschließlich im Rahmen des ITSE-Laborprojekts (Übung 3 „HTL Attack Szenario") durchgeführt und war damit schulisch beauftragt. Wir haben uns selbst klare Regeln gesetzt: Passwörter wurden nie gespeichert oder übertragen, erfasst wurden nur Zeitstempel, E-Mail, Rolle und Klasse. Nach Abschluss des Tests wurde die Aktion aufgelöst und die Betroffenen informiert.
+
+<!-- Bitte prüfen/ergänzen: Wer hat die Durchführung freigegeben (Lehrkraft)? Wurden die gesammelten Daten nach dem Test gelöscht? Wie genau wurden die Betroffenen aufgeklärt? -->
+
 ## Programme
 ### Ausgabe der Schüler der HTL-Braunau
 ```csharp
@@ -154,6 +164,25 @@ Aus der HTL Braunau haben sich ca. 300 Leute angemeldet und es haben sich auch n
 
 ![World4You-Webmail: Zustellversuche und verschickte Phishing-Mail](../Bilder/angriff_3.png)
  
+## Gegenmaßnahmen
+
+**Woran erkennt man den Angriff?**
+
+- Die Absenderdomain passt nicht zur echten Schule (`htl-buffet.at` statt `htl-braunau.at`).
+- Die Login-Seite läuft auf einer fremden Domain, nicht auf dem echten Microsoft-/Schul-Login.
+- Ungewöhnlicher Anlass mit Anreiz bzw. Druck (Gewinnspiel) und die Aufforderung, das Passwort einzugeben.
+
+**Wie schützt man sich?**
+
+- Absenderadresse und Link-Ziel genau prüfen (URL vor dem Klick ansehen) und nie Zugangsdaten auf unbekannten Seiten eingeben.
+- Technisch: SPF, DKIM und DMARC auf der echten Domain sauber konfigurieren, damit gefälschte Absender abgewiesen werden oder im Spam landen.
+- Mehr-Faktor-Authentifizierung (MFA) einsetzen – ein abgegriffenes Passwort allein reicht dann nicht aus.
+- Verdächtige Mails an die IT/Administration melden; regelmäßige Awareness-Schulungen durchführen.
+
+## Reflexion
+
+Rückblickend hätten wir von Anfang an World4You verwenden sollen. Wir haben zuerst Zeit mit Newsletter-Tools (Sender.net, Rapidmail, Brevo) verloren, die eine Bestätigung als reale Organisation verlangten. Mit einer eigenen Domain samt korrekt eingerichtetem SPF und DKIM wäre der Versand von Beginn an möglich gewesen.
+
 ## Quellen
  
 - [World4You](https://www.world4you.com/) – Domain-Registrierung und E-Mail-Hosting
