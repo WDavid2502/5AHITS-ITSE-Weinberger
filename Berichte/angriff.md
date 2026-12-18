@@ -12,7 +12,8 @@
  
 ## Gruppe und Aufgabenverteilung
 
-<!-- Aufgabenverteilung: wer von uns 4 hat was gemacht (bitte ausfüllen) -->
+David hat den Bericht geschrieben. Florian hat per Vibe Coding die Website erstellt.
+Simon hat sich um die Domäne gekümmert. Lukas hat sich um die E-Mail-Aussendung gekümmert.
 
 ## Idee bzw. Ideenerweiterung
 
@@ -30,9 +31,10 @@ Geeinigt haben wir uns am Ende darauf, von einer externen E-Mail zu schicken und
  
 ## Ethischer Rahmen
 
-Der Angriff wurde ausschließlich im Rahmen des ITSE-Laborprojekts (Übung 3 „HTL Attack Szenario") durchgeführt und war damit schulisch beauftragt. Wir haben uns selbst klare Regeln gesetzt: Passwörter wurden nie gespeichert oder übertragen, erfasst wurden nur Zeitstempel, E-Mail, Rolle und Klasse. Nach Abschluss des Tests wurde die Aktion aufgelöst und die Betroffenen informiert.
+Der Angriff wurde ausschließlich im Rahmen des ITSE-Laborprojekts (Übung 3 „HTL Attack Szenario") durchgeführt und war damit schulisch beauftragt. Wir haben uns selbst klare Regeln gesetzt: Passwörter wurden nie gespeichert oder übertragen, erfasst wurden nur Zeitstempel, E-Mail, Rolle und Klasse. Nach Abschluss des Tests wurde die Aktion aufgelöst und die Betroffenen informiert. Nach dem Angriff haben wir 
+uns bei dem HTL Buffet entschuldigt.
 
-<!-- Bitte prüfen/ergänzen: Wer hat die Durchführung freigegeben (Lehrkraft)? Wurden die gesammelten Daten nach dem Test gelöscht? Wie genau wurden die Betroffenen aufgeklärt? -->
+
 
 ## Programme
 ### Ausgabe der Schüler der HTL-Braunau
