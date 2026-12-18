@@ -31,9 +31,7 @@ Geeinigt haben wir uns am Ende darauf, von einer externen E-Mail zu schicken und
  
 ## Ethischer Rahmen
 
-Der Angriff wurde ausschließlich im Rahmen des ITSE-Laborprojekts (Übung 3 „HTL Attack Szenario") durchgeführt und war damit schulisch beauftragt. Wir haben uns selbst klare Regeln gesetzt: Passwörter wurden nie gespeichert oder übertragen, erfasst wurden nur Zeitstempel, E-Mail, Rolle und Klasse. Nach Abschluss des Tests wurde die Aktion aufgelöst und die Betroffenen informiert. Nach dem Angriff haben wir 
-uns bei dem HTL Buffet entschuldigt.
-
+Der Angriff wurde ausschließlich im Rahmen des ITSE-Laborprojekts durchgeführt und war damit schulisch beauftragt. Wir haben uns selbst klare Regeln gesetzt: Passwörter wurden nie gespeichert oder übertragen, erfasst wurden nur Zeitstempel, E-Mail, Rolle und Klasse. Nach Abschluss des Tests wurde die Aktion aufgelöst und die Betroffenen informiert. Nach dem Angriff haben wir uns bei dem HTL Buffet entschuldigt, sie waren nicht allzu böse.
 
 
 ## Programme
@@ -173,7 +171,7 @@ Aus der HTL Braunau haben sich ca. 300 Leute angemeldet und es haben sich auch n
 
 **Woran erkennt man den Angriff?**
 
-- Die Absenderdomain passt nicht zur echten Schule (`htl-buffet.at` statt `htl-braunau.at`).
+- Die Absenderdomain passt nicht zur echten Schule (`htl-buffet.at` statt `htl-braunau.at`), es steht also „extern" bei der E-Mail dabei.
 - Die Login-Seite läuft auf einer fremden Domain, nicht auf dem echten Microsoft-/Schul-Login.
 - Ungewöhnlicher Anlass mit Anreiz bzw. Druck (Gewinnspiel) und die Aufforderung, das Passwort einzugeben.
 
@@ -186,7 +184,7 @@ Aus der HTL Braunau haben sich ca. 300 Leute angemeldet und es haben sich auch n
 
 ## Reflexion
 
-Rückblickend hätten wir von Anfang an World4You verwenden sollen. Wir haben zuerst Zeit mit Newsletter-Tools (Sender.net, Rapidmail, Brevo) verloren, die eine Bestätigung als reale Organisation verlangten. Mit einer eigenen Domain samt korrekt eingerichtetem SPF und DKIM wäre der Versand von Beginn an möglich gewesen.
+Rückblickend hätten wir von Anfang an World4You verwenden sollen. Wir haben zuerst Zeit mit Newsletter-Tools (Sender.net, Rapidmail, Brevo) verloren, die eine Bestätigung als reale Organisation verlangten. Mit einer eigenen Domain samt korrekt eingerichtetem SPF und DKIM wäre der Versand von Beginn an möglich gewesen, aber für das nächste Mal wissen wir es dann.
 
 ## Quellen
  
